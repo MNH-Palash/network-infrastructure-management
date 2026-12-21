@@ -1,0 +1,8 @@
+flowchart TD
+    Internet((Internet)) --> Edge[Edge Router]
+    Edge --> FW[Firewall]
+    FW --> Core[Core Switch]
+    Core --> Users[User VLAN 10]
+    Core --> Servers[Server VLAN 20]
+    Core --> Guest[Guest VLAN 30]
+    Core --> Mgmt[Management VLAN 99]

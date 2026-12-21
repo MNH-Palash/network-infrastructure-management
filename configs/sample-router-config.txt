@@ -1,0 +1,24 @@
+# Vendor-neutral illustrative configuration plan
+# NOT executable CLI syntax for any vendor/device. Lab/documentation only.
+
+DEVICE_NAME: EDGE-RTR-01
+ROLE: Internet edge router
+WAN_INTERFACE: ISP-provided uplink
+LAN_TRANSIT: 10.20.0.0/30
+DEFAULT_ROUTE: ISP-provided next hop
+NTP: approved organizational time source
+DNS_FORWARDERS: approved organizational resolvers
+
+INTERFACE_PLAN:
+  - VLAN 10 gateway: 10.20.10.1/24
+  - VLAN 20 gateway: 10.20.20.1/24
+  - VLAN 30 gateway: 10.20.30.1/24
+  - VLAN 99 gateway: 10.20.99.1/24
+
+BASELINE:
+  - Disable unused interfaces and services.
+  - Restrict management to the approved management subnet.
+  - Use secure management protocols and strong authentication.
+  - Apply approved ingress/egress filtering.
+  - Enable time synchronization and centralized logging.
+  - Store configuration backups securely.

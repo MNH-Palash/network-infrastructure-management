@@ -1,0 +1,6 @@
+Rule ID,Source,Destination,Service,Action,Logging,Business purpose,Status
+FW-001,User VLAN 10,Approved DNS resolver,DNS TCP/UDP 53,Allow,Yes,Name resolution,Illustrative only
+FW-002,User VLAN 10,Approved web proxy,HTTPS TCP 443,Allow,Yes,Approved web access,Illustrative only
+FW-003,Guest VLAN 30,Internal server VLAN 20,Any,Deny,Yes,Guest isolation,Illustrative only
+FW-004,Guest VLAN 30,Internet,Approved outbound services,Allow,Yes,Guest internet access,Illustrative only
+FW-005,Management VLAN 99,Network devices,Approved management services,Allow,Yes,Restricted administration,Illustrative only
